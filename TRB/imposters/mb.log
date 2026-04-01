@@ -1,0 +1,20 @@
+{"level":"info","message":"[mb:2525] mountebank v2.9.1 now taking orders - point your browser to http://localhost:2525/ for help","timestamp":"2026-04-01T09:57:57.476Z"}
+{"level":"info","message":"[mb:2525] PUT /imposters","timestamp":"2026-04-01T09:57:57.522Z"}
+{"level":"info","message":"[http:8080 API-Automoveis-e-Gestao] Open for business...","timestamp":"2026-04-01T09:57:57.531Z"}
+{"level":"info","message":"[http:8080 API-Automoveis-e-Gestao] ::1:60968 => GET /api/marcas","timestamp":"2026-04-01T09:57:59.619Z"}
+{"level":"info","message":"[http:8080 API-Automoveis-e-Gestao] ::1:60969 => GET /api/cars?brand=Toyota","timestamp":"2026-04-01T09:57:59.667Z"}
+{"level":"info","message":"[http:8080 API-Automoveis-e-Gestao] ::1:60970 => GET /api/cars","timestamp":"2026-04-01T09:57:59.713Z"}
+{"level":"info","message":"[http:8080 API-Automoveis-e-Gestao] ::1:60971 => POST /api/login","timestamp":"2026-04-01T09:57:59.757Z"}
+{"level":"info","message":"[http:8080 API-Automoveis-e-Gestao] ::1:60972 => POST /api/login","timestamp":"2026-04-01T09:57:59.798Z"}
+{"level":"info","message":"[http:8080 API-Automoveis-e-Gestao] ::1:60973 => POST /api/users","timestamp":"2026-04-01T09:57:59.801Z"}
+{"level":"info","message":"[http:8080 API-Automoveis-e-Gestao] ::1:60974 => POST /api/users","timestamp":"2026-04-01T09:57:59.805Z"}
+{"level":"info","message":"[http:8080 API-Automoveis-e-Gestao] ::1:60975 => POST /api/temperature","timestamp":"2026-04-01T09:57:59.845Z"}
+{"level":"info","message":"[http:8080 API-Automoveis-e-Gestao] ::1:60976 => POST /api/temperature","timestamp":"2026-04-01T09:57:59.848Z"}
+{"level":"info","message":"[http:8080 API-Automoveis-e-Gestao] ::1:60977 => POST /api/tasks","timestamp":"2026-04-01T09:57:59.890Z"}
+{"level":"info","message":"[http:8080 API-Automoveis-e-Gestao] ::1:60978 => POST /api/tasks","timestamp":"2026-04-01T09:57:59.893Z"}
+{"level":"info","message":"[http:8080 API-Automoveis-e-Gestao] ::1:60979 => POST /api/auth","timestamp":"2026-04-01T09:57:59.938Z"}
+{"level":"info","message":"[http:8080 API-Automoveis-e-Gestao] ::1:60980 => GET /api/profile","timestamp":"2026-04-01T09:57:59.982Z"}
+{"level":"info","message":"[http:8080 API-Automoveis-e-Gestao] ::1:60981 => GET /api/profile","timestamp":"2026-04-01T09:58:00.029Z"}
+{"level":"info","message":"[http:8080 API-Automoveis-e-Gestao] ::1:60982 => POST /api/qualquer","timestamp":"2026-04-01T09:58:00.033Z"}
+{"level":"info","message":"[http:8080 API-Automoveis-e-Gestao] ::1:60983 => GET /api/inexistente","timestamp":"2026-04-01T09:58:00.036Z"}
+{"level":"info","message":"[mb:2525] Adios - see you soon?","timestamp":"2026-04-01T10:29:41.798Z"}

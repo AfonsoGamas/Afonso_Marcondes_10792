@@ -1,0 +1,4 @@
+{"level":"info","message":"[mb:2525] mountebank v2.9.3 now taking orders - point your browser to http://localhost:2525/ for help","timestamp":"2026-04-01T14:58:13.962Z"}
+{"level":"info","message":"[mb:2525] PUT /imposters","timestamp":"2026-04-01T14:58:14.120Z"}
+{"level":"info","message":"[http:3000 API-Gestao-Alunos-Completa] Open for business...","timestamp":"2026-04-01T14:58:14.126Z"}
+{"level":"info","message":"[mb:2525] Adios - see you soon?","timestamp":"2026-04-01T14:58:19.096Z"}
